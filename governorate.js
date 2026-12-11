@@ -2602,132 +2602,711 @@ const governorates = {
     credit: "Department of Defense - American Forces Information Service",
     creditUrl: "https://commons.wikimedia.org/wiki/Category:Numaniyah"
 },
-        "Al-Hay Historic Town",
-        "Al-Aziziyah",
-        "Dujaili Marshes",
-        "Damlaj Marshes",
-        "Al-Suwaira Date Palm Groves",
-        "Badra Natural Landscapes",
-        "Zurbatiyah Border Landscapes"
+        {
+    name: "Al-Hay Historic Town",
+    description: "A historic town in southern Wasit Governorate, located near the Tigris River. Al-Hay is known for its traditional Iraqi character, agricultural surroundings, and historical connection to the region.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hay%2C%20Wasit%20-%20Jul%206%2C%202018.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Populated_places_in_Wasit_Governorate"
+},
+       {
+    name: "Al-Aziziyah",
+    description: "A town in Wasit Governorate, situated along important agricultural and transportation routes. It is known for its local markets, surrounding farmland, and traditional community life.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20street%2C%20Al-Aziziyah%2C%20Wasit%20-%20Apr%2023%2C%202018.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Main_street,_Al-Aziziyah,_Wasit_-_Apr_23,_2018.jpg"
+},
+       {
+    name: "Dujaili Marshes",
+    description: "A natural wetland area in Wasit Governorate, characterized by seasonal water bodies, aquatic vegetation, and habitats that support local wildlife and bird species.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Damlaj Marshes",
+    description: "A large wetland area located between Wasit and Al-Qadisiyyah Governorates. The marshes contain seasonal lakes, water channels, and diverse habitats that support birds and other wildlife.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Dalmaj%20marsh001.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Marshes_of_Iraq"
+},
+        {
+    name: "Al-Suwaira Date Palm Groves",
+    description: "Agricultural areas surrounding Al-Suwaira, known for their date palm plantations and fertile farmland. These groves reflect the importance of date cultivation in the agricultural heritage of Wasit.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Badra Natural Landscapes",
+    description: "The natural surroundings of Badra in eastern Wasit, near the Iranian border. The area is characterized by open landscapes, dry plains, and nearby foothills that create distinctive scenery.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Badra%2C%20Wasit%20-%20Jul%203%2C%202018.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Populated_places_in_Wasit_Governorate"
+},
+       {
+    name: "Zurbatiyah Border Landscapes",
+    description: "A border area in eastern Wasit near Iran, surrounded by natural terrain and landscapes connecting the Iraqi plains with the nearby mountainous regions.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/٢٠١٧٠٣٣١العراق%20الكوت%20ناحية%20زرباطية%20١١٣٨٣٦.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:٢٠١٧٠٣٣١العراق_الكوت_ناحية_زرباطية_١١٣٨٣٦.jpg"
+},
     ]
 },
 
    "Al-Qadisiyyah": {
     description: "Al-Qadisiyyah is a historic governorate in southern Iraq, known for its ancient Sumerian archaeological cities, agricultural landscapes, rivers and marshlands.",
     landmarks: [
-        "Nippur (Nuffar) Archaeological City",
-        "Ekur Temple of Enlil",
-        "Nippur Ziggurat",
-        "Nippur Ancient City Walls",
-        "Shatt Al-Nil Ancient Canal",
-        "Shuruppak (Tell Fara) Archaeological Site",
-        "Isin (Ishan Bahriyat) Archaeological Site",
-        "Adab (Bismaya) Archaeological Site",
-        "Kisurra (Tell Abu Hatab) Archaeological Site",
-        "Drehem (Puzrish-Dagan) Archaeological Site",
-        "Abu Salabikh Archaeological Site",
-        "Zilibat Archaeological Site",
-        "Al-Dreihimiya Archaeological Site",
-        "Mard Archaeological Site",
-        "Hor Al-Delmj Marshes",
-        "Diwaniyah Corniche",
-        "Diwaniyah Old Market",
-        "Diwaniyah City Centre",
-        "Al-Daghara River",
-        "Afak Historic Area",
-        "Hamza Historic Area",
-        "Shamiya Historic Area"
+        {
+    name: "Nippur (Nuffar) Archaeological City",
+    description: "One of the most important ancient Sumerian cities in Iraq, Nippur was the religious center of Sumer and the home of the Temple of Enlil. Its archaeological remains preserve thousands of years of Mesopotamian history.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggurat%20of%20Nippur%20from%20the%20Southwest.jpg",
+    credit: "Noémi Alzayadi",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Nippur_from_the_Southwest.jpg"
+},
+        {
+    name: "Ekur Temple of Enlil",
+    description: "The ancient temple of Enlil, the chief god of the Sumerian pantheon, was one of the most sacred religious structures in Mesopotamia. It stood at the heart of Nippur and attracted worshippers from across Sumer.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Enlil%20%2830255900594%29.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Temple_of_Enlil_(30255900594).jpg"
+},
+        {
+    name: "Nippur Ziggurat",
+    description: "The ziggurat of Nippur was a major religious structure associated with the Temple of Enlil. Its remains include a massive raised platform that reflects the architectural and religious achievements of ancient Sumer.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20View%20of%20the%20Ziggurat%20at%20Nippur%20-%20Upper%20Terraces%20and%20Summit%20Structure%2001.jpg",
+    credit: "Noémi Alzayadi",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_the_Ziggurat_at_Nippur_-_Upper_Terraces_and_Summit_Structure_01.jpg"
+},
+        {
+    name: "Nippur Ancient City Walls",
+    description: "The remains of the defensive walls that once surrounded ancient Nippur. Archaeological investigations revealed a massive fortified enclosure with several gates that protected the city's residential and religious districts.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins%20from%20a%20temple%20in%20Naffur.jpg",
+    credit: "Jasmine N. Walthall",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Ruins_from_a_temple_in_Naffur.jpg"
+},
+       {
+    name: "Shatt Al-Nil Ancient Canal",
+    description: "An ancient canal that runs through the archaeological remains of Nippur, dividing the city into eastern and western sections. It was an important part of the city's water system and urban layout in ancient Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20View%20of%20the%20Ziggurat%20at%20Nippur%20-%20Upper%20Terraces%20and%20Summit%20Structure%2001.jpg",
+    credit: "Noémi Alzayadi",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_the_Ziggurat_at_Nippur_-_Upper_Terraces_and_Summit_Structure_01.jpg"
+},
+       {
+    name: "Shuruppak (Tell Fara) Archaeological Site",
+    description: "The remains of the ancient Sumerian city of Shuruppak, one of the important urban centers of early Mesopotamia. It is famous for its ancient cuneiform tablets, early administrative records, and its connection to the Sumerian flood tradition.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Clay%20tablet.%20List%20of%20different%20professions.%20From%20Shuruppak%20%28modern%20Tell%20Fara%29%2C%20Iraq.%20Baked%20clay.%20Early%20Dynastic%20period%2C%202600-2500%20BCE.%20Pergamon%20Museum%2C%20Berlin%2C%20Germany.jpg",
+    credit: "Osama Shukir Muhammed Amin",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Shuruppak"
+},
+        {
+    name: "Isin (Ishan Bahriyat) Archaeological Site",
+    description: "The remains of the ancient Mesopotamian city of Isin, an important political and cultural center that flourished after the decline of the Ur III dynasty. The site contains archaeological remains from the Isin-Larsa period.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Iraqi%20Looters%20in%20the%20Archaeological%20site%20of%20Isin%201.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Isin"
+},
+        {
+    name: "Adab (Bismaya) Archaeological Site",
+    description: "The archaeological remains of the ancient Sumerian city of Adab, an important city-state in southern Mesopotamia. Excavations have uncovered ancient buildings, artifacts, and evidence of early urban civilization.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Administrative%20tablet%20excavated%20in%20Adab%20%28ca.%202600-2500%20BC%29%20-%20CUSAS%2035%2C%20007%20%28P252035%29.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Adab"
+},
+        {
+    name: "Kisurra (Tell Abu Hatab) Archaeological Site",
+    description: "The remains of the ancient Mesopotamian city of Kisurra, located at Tell Abu Hatab. Archaeological surveys have documented its settlement remains and the effects of extensive looting across the ancient site.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Drehem (Puzrish-Dagan) Archaeological Site",
+    description: "An ancient administrative center from the Ur III period, known for managing livestock, agricultural products, and state resources. Its archaeological remains provide valuable information about the economy and administration of ancient Sumer.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Abu Salabikh Archaeological Site",
+    description: "An ancient Sumerian settlement in Al-Qadisiyyah Governorate, dating back to the Early Dynastic period. The site contains several archaeological mounds and is famous for discoveries of early cuneiform tablets, residential buildings, and evidence of ancient urban life.",
+    image: "https://archiqoo.com/images/gallery/abu_salabikh.jpg",
+    credit: "Gavin Collins",
+    creditUrl: "https://archiqoo.com/locations/abu_salabikh.php"
+},
+        {
+    name: "Zilibat Archaeological Site",
+    description: "An archaeological location within the ancient settlement landscape of Al-Qadisiyyah. The surrounding region contains remains of early Mesopotamian communities, temples, and settlement mounds that reflect the development of Sumerian civilization.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Zibliya%20SunTemple005.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Afak"
+},
+        {
+    name: "Al-Dreihimiya Archaeological Site",
+    description: "An archaeological mound in the historic landscape of Al-Qadisiyyah. It forms part of the wider network of ancient settlements that developed along the waterways and fertile plains of southern Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Zibliya%20SunTemple006.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Afak"
+},
+        {
+    name: "Mard Archaeological Site",
+    description: "An archaeological location associated with the ancient settlement history of Al-Qadisiyyah. The region preserves traces of early communities that contributed to the growth of agriculture, trade, and urban civilization in Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Zibliya%20SunTemple007.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Afak"
+},
+        {
+    name: "Hor Al-Delmj Marshes",
+    description: "A large wetland ecosystem located between Al-Qadisiyyah and Wasit Governorates. The marshes feature extensive water surfaces, reeds, aquatic plants, and habitats for migratory birds and other wildlife. They are an important natural destination for birdwatching and ecological tourism.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Dalmaj%20marsh001.jpg",
+    credit: "Re1mod",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Dalmaj_marsh001.jpg"
+},
+     {
+    name: "Diwaniyah Corniche",
+    description: "A riverside recreational destination in Diwaniyah, overlooking the river and offering pleasant views of the surrounding urban landscape. It is a popular place for walking, relaxation, and spending time with family and friends.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9%20..%D8%A7%D9%84%D8%B4%D8%B7%20%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Al-Shamiya"
+},
+        {
+    name: "Diwaniyah Old Market",
+    description: "A traditional commercial area in the historic center of Diwaniyah. The market reflects the city's trading heritage, with local shops offering food, clothing, household goods, and traditional products.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B5%D9%88%D8%B1%20%D9%85%D9%86%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9.jpg",
+    credit: "Qudees",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1_%D9%85%D9%86_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9.jpg"
+},
+       {
+    name: "Diwaniyah City Centre",
+    description: "The central urban district of Diwaniyah, the capital of Al-Qadisiyyah Governorate. It contains commercial streets, public buildings, shops, restaurants, and important community spaces that represent the city's modern lifestyle.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B5%D9%88%D8%B1%20%D9%85%D9%86%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9.jpg",
+    credit: "Qudees",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1_%D9%85%D9%86_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9.jpg"
+},
+        {
+    name: "Al-Daghara River",
+    description: "A river in Al-Qadisiyyah Governorate that supports agriculture and irrigation in the surrounding rural communities. Its waterway is an important part of the local landscape and the traditional agricultural life of the region.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9%20..%D8%A7%D9%84%D8%B4%D8%B7%20%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Al-Shamiya"
+},
+        {
+    name: "Afak Historic Area",
+    description: "A historic town in Al-Qadisiyyah Governorate, located near the archaeological landscape of ancient Nippur and other Mesopotamian settlements. Afak is surrounded by agricultural lands and preserves the traditional character of rural Iraqi towns.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Dalmaj%20marsh002.jpg",
+    credit: "Re1mod",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Afak"
+},
+        {
+    name: "Hamza Historic Area",
+    description: "A historic district in southern Al-Qadisiyyah Governorate, known for its agricultural surroundings, traditional settlements, and connection to the cultural heritage of the Middle Euphrates region.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B5%D9%88%D8%B1%20%D9%85%D9%86%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9.jpg",
+    credit: "Qudees",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1_%D9%85%D9%86_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9.jpg"
+},
+        {
+    name: "Shamiya Historic Area",
+    description: "A historic town in Al-Qadisiyyah Governorate, situated in the Middle Euphrates region. It is known for its agricultural lands, traditional neighborhoods, waterways, and cultural heritage. The town reflects the close relationship between local communities and the Euphrates irrigation system.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%82%D8%B6%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9%20..%D8%A7%D9%84%D8%B4%D8%B7%20%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A.jpg",
+    credit: "Wikimedia Commons",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Al-Shamiya"
+},
     ]
 },
 
    "Al-Muthanna": {
     description: "Al-Muthanna is a southern Iraqi governorate known for its ancient Sumerian heritage, desert landscapes, historic sites, natural lakes and the Euphrates River.",
     landmarks: [
-        "Uruk (Warka) Archaeological City",
-        "Eanna Temple Complex",
-        "Anu District of Uruk",
-        "Anu Ziggurat",
-        "Uruk Ancient City Walls",
-        "Temple of Gareus",
-        "Lake Sawa",
-        "Al-Qusayr Sasanian Fortress",
-        "Nugra Salman Historic Prison",
-        "Al-Khidr Shrine",
-        "Prophet Solomon Shrine",
-        "Imam Al-Mahdi Shrine",
-        "Sayyid Ibrahim Al-Ahmar Shrine",
-        "Shrine of Sayyid Ahmad ibn Imam Al-Kadhim",
-        "Al-Safat Natural Area",
-        "Salibat Water Depression",
-        "Al-Wahshiya Natural Springs",
-        "Samawah Corniche",
-        "Samawah Old Market",
+        {
+    name: "Uruk (Warka) Archaeological City",
+    description: "Uruk, also known as Warka, was one of the earliest major cities in ancient Mesopotamia. It flourished during the fourth millennium BCE and played a central role in the development of urban civilization, monumental architecture, and early writing. Its archaeological remains include major temple districts, ancient walls, and monumental structures.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Uruk%20Archaeological%20site%20at%20Warka%2C%20Iraq%20MOD%2045156521.jpg",
+    credit: "SAC Andy Holmes (RAF) / Ministry of Defence",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Uruk_Archaeological_site_at_Warka,_Iraq_MOD_45156521.jpg"
+},
+  {
+    name: "Eanna Temple Complex",
+    description: "The Eanna Temple Complex was one of the principal religious precincts of ancient Uruk, dedicated to the goddess Inanna. It contained several monumental temples and buildings constructed during different historical periods. Excavations in this area revealed important architectural remains and thousands of cuneiform tablets, providing valuable evidence about religion, administration, and early urban life in Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Eanna%20Ziggurat%20West%20Corner%20Far%20View.jpg",
+    credit: "Marjon Verburg",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Eanna_Ziggurat_West_Corner_Far_View.jpg"
+},
+        {
+    name: "Anu District of Uruk",
+    description: "The Anu District was a major religious precinct in ancient Uruk, dedicated to Anu, the Mesopotamian sky god. It included the monumental Anu Ziggurat and the White Temple, which stood on a raised platform. This district is an important example of early monumental religious architecture in southern Mesopotamia.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Anu Ziggurat",
+    description: "The Anu Ziggurat is a monumental ancient temple platform in the Anu District of Uruk. It was developed through several building phases and supported the White Temple dedicated to the sky god Anu. The structure is among the earliest examples of monumental religious architecture in southern Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Uruk%20ziggurat%20%281%29.jpg",
+    credit: "tobeytravels",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Uruk_ziggurat_(1).jpg"
+},
+        {
+    name: "Uruk Ancient City Walls",
+    description: "The ancient city walls of Uruk formed part of the urban boundaries of one of the earliest cities in Mesopotamia. They are associated in ancient literary tradition with King Gilgamesh. Archaeological research and site plans document the city's boundaries and its development over several historical periods.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Temple of Gareus",
+    description: "The Temple of Gareus is a well-preserved Parthian-period temple located within the ancient city of Uruk in Muthanna Governorate. Built around the second century AD, it is distinguished by its brick construction and reflects the continued religious importance of Uruk long after the decline of the Sumerian city.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gareus%20Temple.jpg",
+    credit: "Ameeryahya84",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Gareus_Temple.jpg"
+},
+        {
+    name: "Lake Sawa",
+    description: "Lake Sawa is a saline, closed-basin lake located in the desert west of Samawah. It was historically known for its unusual geological formations, high salinity, and groundwater-fed ecosystem. The lake experienced severe water loss in recent years due to drought and groundwater depletion, making it an important site for environmental and ecological study.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sawa%20lake%20Iraq.jpg",
+    credit: "aziz1005",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Sawa_lake_Iraq.jpg"
+},
+       {
+    name: "Al-Qusayr Sasanian Fortress",
+    description: "Al-Qusayr Fortress is an archaeological landmark located in Wadi Al-Qusayr, north of Basiya, in Al-Salman District of Muthanna Governorate. Covering approximately 4,122 square metres, the fortress is built with fired mud bricks bonded with gypsum and bitumen. Its massive walls, which reach approximately 6 to 12 metres in height, feature cylindrical towers at the corners. The fortress served as a military camp during the Sasanian period and was later used as a fortified base during the Abbasid era, making it an important part of southern Iraq's historical heritage.",
+    image: "https://newsabah.com/wp-content/uploads/2026/05/2-9.jfif",
+    credit: "Al-Sabah Al-Jadeed Newspaper",
+    creditUrl: "https://newsabah.com/newspaper/292949"
+},
+        {
+    name: "Nugra Salman Historic Prison",
+    description: "Nugra Salman Prison is a historic fortress located near Al-Salman in the desert of Muthanna Governorate. Originally constructed during the 1920s and 1930s, it became a major political detention centre under successive Iraqi governments. It is especially remembered for the imprisonment of Kurdish civilians and political detainees during the Anfal campaign.",
+    image: "https://www.geshtyar.com/ariaApp/geshtyar/files/du/art_article/63e27a8bac86c.jpg",
+    credit: "Geshtyar",
+    creditUrl: "https://www.geshtyar.com/blog/63e27a82c46af"
+},
+        {
+    name: "Al-Khidr Shrine",
+    description: "Al-Khidr Shrine is a religious landmark in Al-Khidr District, Muthanna Governorate. It is associated with the revered figure of Al-Khidr and attracts visitors for prayer and religious observances. The shrine is an important part of the religious and cultural heritage of the district.",
+    image: "https://pbs.twimg.com/media/DV_3AeDWAAAWNIQ.jpg",
+    credit: "Freedom_BFA",
+    creditUrl: "https://x.com/Freedom_BFA/status/963760870160584704"
+},
+       {
+    name: "Prophet Solomon Shrine",
+    description: "The Prophet Solomon Shrine is a religious and archaeological landmark located in Al-Warka District, Muthanna Governorate, Iraq. It stands near the entrance road to Al-Warka and is traditionally associated with Prophet Solomon. The site is officially listed among the archaeological heritage locations of Muthanna Governorate under Iraqi heritage designation No. 27 of 2002. It represents an important part of the region's religious traditions and historical landscape.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Imam Al-Mahdi Shrine",
+    description: "The Imam Al-Mahdi Shrine is a religious landmark located in Samawah, the capital of Muthanna Governorate, Iraq. The site is associated with Imam Al-Mahdi and serves as a place of worship and religious gatherings for the local community. Its distinctive green dome and mosque structure make it a recognizable religious site in the city.",
+    image: "https://praysalat.com/assets/images/mosque/6887d02673a9032.jpg",
+    credit: "PraySalat",
+    creditUrl: "https://praysalat.com/mosque/as-samawah/56047-imam-mahdi-mosque"
+},
+        {
+    name: "Sayyid Ibrahim Al-Ahmar Shrine",
+    description: "The Shrine of Sayyid Ibrahim Al-Ahmar is a religious and historical landmark located in the Bani Arid area, approximately 10 kilometers from Al-Rumaitha in Muthanna Governorate, Iraq. It is associated with Sayyid Ibrahim ibn Abdullah al-Mahd ibn Al-Hasan al-Muthanna, who was known as Al-Ahmar Al-Aynayn. The shrine is an important destination for local visitors and religious gatherings, and its dome has undergone restoration and decorative renovation.",
+    image: "https://mzarat.iq/wp-content/uploads/2025/07/514869147_122153227190587410_2020098222909341791_n.jpg",
+    credit: "General Secretariat of the Holy Shiite Shrines in Iraq",
+    creditUrl: "https://mzarat.iq/archives/42482"
+},
+       
+        {
+    name: "Samawah Corniche",
+    description: "Samawah Corniche is a public riverside promenade along the Euphrates River in the centre of Samawah. It is a popular recreational destination for residents, offering river views and spaces for walking, relaxation, and family gatherings. The corniche is an important part of the city's urban landscape and social life.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D9%88%D9%87%2002.jpg",
+    credit: "Zaincashu",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D9%88%D9%87_02.jpg"
+},
+        {
+    name: "Samawah Old Market",
+    description: "Samawah Old Market is a traditional commercial area in the city of Samawah, the capital of Muthanna Governorate. The market represents the city's trading heritage and contains shops and commercial stalls serving local residents. It reflects the traditional economic and social life of the city and remains an important part of its urban identity.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Samawah%20Bazaar%20%2830218247324%29.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Samawah"
+},
         "Samawah Old Government Buildings",
-        "Euphrates River in Samawah",
-        "Southern Samawah Desert",
-        "Al-Khidhir Palm Groves",
-        "Rumaitha Historic Area",
-        "Al-Suwayr Natural Areas"
+        {
+    name: "Euphrates River in Samawah",
+    description: "The Euphrates River flows through Samawah and is one of the most important geographical features of Muthanna Governorate. It has played a central role in the city's development, supporting agriculture, water supply, and settlement along its banks. The river also shapes the city's landscape and provides important public riverside spaces.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Samawah%20River.jpg",
+    credit: "Saraalk",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Samawah_River.jpg"
+},
+        {
+    name: "Southern Samawah Desert",
+    description: "The Southern Samawah Desert is a vast desert landscape extending south and west of Samawah toward the Saudi Arabian border in Muthanna Governorate, Iraq. It features open plains, low hills, valleys, and seasonal drainage areas. Following winter rainfall, parts of the desert become green grazing lands, while temporary water pools may attract birds and wildlife. The area is known for desert camping, seasonal excursions, and truffle gathering.",
+    image: "https://cdn.964media.com/da4936d3-e971-4ffd-0098-26c37e4be400/large",
+    credit: "964 Media",
+    creditUrl: "https://964media.com/18364/"
+},
+       {
+    name: "Al-Khidhir Palm Groves",
+    description: "Al-Khidhir Palm Groves are agricultural areas located in Al-Khidhir District of Muthanna Governorate, Iraq. The groves extend across fertile lands near the Euphrates River and its irrigation channels. Date palms are an important part of the local agricultural landscape, alongside other crops grown in the surrounding fields. These green areas represent the rural character and traditional farming heritage of Al-Khidhir.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+       {
+    name: "Rumaitha Historic Area",
+    description: "Rumaitha is a historic city in Muthanna Governorate, Iraq, located approximately 25 kilometers north of Samawah along one of the Euphrates River branches. The city holds an important place in modern Iraqi history as a major center of the 1920 Iraqi Revolution, which began there following the arrest of Sheikh Shaalan Abu Al-Joon. Rumaitha and its surrounding area also contain archaeological sites dating to several historical periods, reflecting the region's long cultural and historical heritage.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Breezes%20of%20Marshes.jpg",
+    credit: "Alihaseep",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Breezes_of_Marshes.jpg"
+},
+       {
+    name: "Al-Suwayr Natural Areas",
+    description: "Al-Suwayr Natural Areas are rural and agricultural landscapes located in Al-Suwayr Subdistrict of Muthanna Governorate, Iraq. The area is connected to the Euphrates River's branching waterways and includes cultivated fields, date palm groves, and open countryside. Its agricultural scenery and river environment reflect the traditional rural landscape of central Muthanna and offer potential for nature-based and countryside tourism.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
     ]
 },
 
    "Dhi Qar": {
     description: "Dhi Qar is a historic governorate in southern Iraq, famous for its ancient Sumerian cities, archaeological treasures, traditional marshland life and the Euphrates River.",
     landmarks: [
-        "Ur Archaeological City",
-        "Great Ziggurat of Ur",
-        "Royal Cemetery of Ur",
-        "Temple of Nanna",
-        "Sacred Precinct of Ur",
-        "Ur International Museum",
-        "House of Abraham (Traditional Site)",
-        "Eridu Archaeological City",
-        "Tell Abu Shahrain",
-        "Eridu Ziggurat",
-        "Girsu Archaeological City",
-        "Tello Archaeological Site",
-        "Temple of Ningirsu",
-        "Lagash Archaeological City",
-        "Tell al-Hiba",
-        "Larsa Archaeological City",
-        "Tell as-Senkereh",
-        "Tell al-Ubaid Archaeological Site",
-        "Tell al-Lahm Archaeological Site",
-        "Chibayish Marshes",
-        "Central Marshes",
-        "Hammar Marshes",
-        "Chibayish Floating Villages",
-        "Traditional Marsh Mudhif Houses",
-        "Nasiriyah Corniche",
-        "Euphrates River in Nasiriyah",
-        "Nasiriyah Old City",
-        "Nasiriyah Heritage Museum"
+        {
+    name: "Ur Archaeological City",
+    description: "Ur is one of the most important ancient Sumerian cities, located near Nasiriyah in Dhi Qar Governorate, Iraq. It flourished as a major political, religious, and economic center, especially during the Third Dynasty of Ur around 2100 BCE. The archaeological site contains the remains of temples, royal buildings, residential districts, and the famous Royal Cemetery. Ur is part of the UNESCO-listed Ahwar of Southern Iraq World Heritage property.",
+    image: "https://amerabdulrazzaq.com/img/ur-ziggurat-and-ningal-temple-720.webp",
+    credit: "Amer Abdul-Razzaq",
+    creditUrl: "https://amerabdulrazzaq.com/en/sites/ur/"
+},
+        {
+    name: "Great Ziggurat of Ur",
+    description: "The Great Ziggurat of Ur is one of the best-preserved ancient Sumerian temple structures in Iraq. It was originally built under King Ur-Nammu during the Third Dynasty of Ur in the late third millennium BCE and dedicated to Nanna, the Sumerian moon god. The monumental structure consists of massive stepped terraces, a mudbrick core, and an outer facing of baked bricks. Its impressive central stairways make it one of the most recognizable archaeological landmarks in Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggurat%20of%20Ur%20Site%20in%20Nasiriyah%2003.jpg",
+    credit: "Alli Khalil",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_03.jpg"
+},
+        {
+    name: "Royal Cemetery of Ur",
+    description: "The Royal Cemetery of Ur is an important archaeological burial complex located within the ancient city of Ur in Dhi Qar Governorate, Iraq. Most of its famous royal tombs date to approximately 2600 BCE. Excavated by British archaeologist Leonard Woolley between 1922 and 1934, the cemetery revealed richly furnished graves containing gold jewelry, musical instruments, ceremonial objects, and other remarkable artifacts. These discoveries provide valuable evidence about Sumerian royal life, burial customs, social hierarchy, and religious beliefs.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Temple of Nanna",
+    description: "The Temple of Nanna was an important religious sanctuary in the ancient Sumerian city of Ur, dedicated to Nanna, the moon god and principal deity of the city. It formed part of Ur's sacred religious complex and was closely associated with the Great Ziggurat built under King Ur-Nammu. The sanctuary played a central role in religious ceremonies, offerings, and the spiritual life of the ancient city's inhabitants. It reflects the importance of lunar worship in Sumerian civilization.",
+    image: "https://amerabdulrazzaq.com/img/ur-ziggurat-and-ningal-temple-720.webp",
+    credit: "Amer Abdul-Razzaq",
+    creditUrl: "https://amerabdulrazzaq.com/en/sites/ur/"
+},
+        {
+    name: "Sacred Precinct of Ur",
+    description: "The Sacred Precinct of Ur was a large enclosed religious and ceremonial district within the ancient Sumerian city of Ur. Surrounded by a protective boundary, the precinct contained important religious, royal, and public buildings, including the Great Ziggurat and sanctuaries dedicated to the city's principal deities. It served as the spiritual and ceremonial center of Ur and demonstrates the organized religious architecture and urban planning of ancient Mesopotamian civilization.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Ur International Museum",
+    description: "The Ur International Museum is a cultural and archaeological museum located within the Ur Tourism City project in Dhi Qar Governorate, Iraq. It is dedicated to presenting the history and heritage of ancient Mesopotamia, particularly the Sumerian civilization. According to the Iraqi News Agency, the museum houses more than 3,000 archaeological artifacts, including original objects, and forms part of a wider cultural and tourism development project near the ancient city of Ur.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+       {
+    name: "House of Abraham (Traditional Site)",
+    description: "The House of Abraham is a traditional religious and historical site located within the ancient city of Ur in Dhi Qar Governorate, Iraq. It is identified by local tradition as the home of Prophet Abraham and is situated among the remains of Ur's ancient residential district. The structure represents the traditional association between Ur and Abraham, although archaeological evidence has not conclusively established that this particular house was his actual residence. The site is an important destination for visitors interested in the religious and cultural history of Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/20160105-Abraham%20house%20in%20Ur%20Iraq.jpg",
+    credit: "Aziz1005",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:20160105-Abraham_house_in_Ur_Iraq.jpg"
+},
+        {
+    name: "Eridu Archaeological City",
+    description: "Eridu is one of the oldest known Sumerian cities, located southwest of Ur in Dhi Qar Governorate, Iraq. It was an important religious center associated with Enki, the Sumerian god of fresh water and wisdom. Archaeological excavations revealed successive settlement layers and numerous temples built over thousands of years, beginning in the Ubaid period around the sixth millennium BCE. Eridu is part of the UNESCO-listed Ahwar of Southern Iraq World Heritage property and provides important evidence of early urban and religious development in Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/World%27s%20First%20City%20(30281054433).jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Eridu"
+},
+        {
+    name: "Tell Abu Shahrain",
+    description: "Tell Abu Shahrain is the modern archaeological name for the ancient Sumerian city of Eridu, located in the desert southwest of Ur in Dhi Qar Governorate, Iraq. The site consists of archaeological mounds containing successive layers of ancient settlement and religious architecture. Excavations revealed a long sequence of temples built one above another, demonstrating the site's continuous religious importance from the Ubaid period into the third millennium BCE. Tell Abu Shahrain is part of the UNESCO-listed Ahwar of Southern Iraq World Heritage property.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/World%27s%20First%20City%20(30281054433).jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Eridu"
+},
+        {
+    name: "Eridu Ziggurat",
+    description: "The Eridu Ziggurat is an ancient stepped religious structure located within the archaeological site of Eridu, at Tell Abu Shahrain in Dhi Qar Governorate, Iraq. Its surviving mudbrick remains reflect the early development of monumental religious architecture in southern Mesopotamia. The structure belongs to the sacred landscape of Eridu, a city closely associated with Enki, the Sumerian god of fresh water and wisdom. The remains provide valuable evidence of the architectural and religious traditions of ancient Sumer.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggurat%20at%20Eridu%20(30809118442).jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Eridu"
+},
+        {
+    name: "Girsu Archaeological City",
+    description: "Girsu was one of the most important ancient Sumerian cities, located at modern Tello in Dhi Qar Governorate, Iraq. It served as a major religious and administrative center of the ancient state of Lagash and flourished during the third millennium BCE. Archaeological excavations uncovered temples, palace remains, thousands of cuneiform tablets, and important works of Sumerian sculpture. The site includes the sacred precinct of the god Ningirsu and remains one of the key places for understanding early Mesopotamian civilization.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kingdom%20of%20Lagash%20%2830658120300%29.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Kingdom_of_Lagash_(30658120300).jpg"
+},
+        {
+    name: "Tello Archaeological Site",
+    description: "Tello is the modern archaeological site of the ancient Sumerian city of Girsu, located in Dhi Qar Governorate, southern Iraq. Archaeological excavations began there in 1877 under the direction of French archaeologist Ernest de Sarzec, helping reveal the importance of Sumerian civilization to modern scholarship. The site contains ancient architectural remains, temple structures, and evidence of a major urban and religious center that flourished during the third millennium BCE.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kingdom%20of%20Lagash%20%2830658120300%29.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Kingdom_of_Lagash_(30658120300).jpg"
+},
+       {
+    name: "Temple of Ningirsu",
+    description: "The Temple of Ningirsu, known as Eninnu or the White Thunderbird, was one of the most important religious buildings in the ancient Sumerian city of Girsu, modern Tello in Dhi Qar Governorate, Iraq. It was dedicated to Ningirsu, the principal patron deity of the ancient state of Lagash. The temple was rebuilt and expanded under rulers such as Gudea during the third millennium BCE. Archaeological investigations announced in 2023 revealed important remains of this long-lost sanctuary within Girsu's sacred precinct.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Lagash Archaeological City",
+    description: "Lagash was one of the major Sumerian city-states of ancient Mesopotamia, located at Tell al-Hiba in Dhi Qar Governorate, Iraq. It flourished during the third millennium BCE and became an influential political, economic, and cultural center. The city was ruled by notable leaders such as Ur-Nanshe, Eannatum, and Gudea, whose inscriptions and monuments provide valuable historical records. Archaeological excavations have revealed extensive settlement remains, administrative buildings, and evidence of a sophisticated Sumerian urban society.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tell%20al%20Hiba%20%2822795101268%29.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Lagash"
+},
+        {
+    name: "Tell al-Hiba",
+    description: "Tell al-Hiba is the archaeological site of ancient Lagash, located approximately 24 kilometers east of Shatra in Dhi Qar Governorate, Iraq. Covering more than 600 hectares, it is one of the largest ancient settlement mounds in southern Mesopotamia. The site was occupied from the fifth millennium BCE until the middle of the second millennium BCE and contains evidence of a major Sumerian urban center. Archaeological research resumed in 2019 through a joint project involving the University of Pennsylvania, the University of Cambridge, and Iraq's State Board of Antiquities and Heritage.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tell%20al%20Hiba%20%2822795101268%29.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/Category:Lagash"
+},
+        {
+    name: "Larsa Archaeological City",
+    description: "Larsa was an important ancient Sumerian city located in Dhi Qar Governorate, southern Iraq. It became the capital of a powerful kingdom during the early second millennium BCE and reached its greatest political influence under King Rim-Sin I. The city was an important religious center dedicated to Utu, the Sumerian sun god, and was famous for the E-babbar temple complex and its ziggurat. Archaeological remains include temples, residential buildings, palace structures, and evidence of an extensive ancient urban settlement.",
+    image: "https://amerabdulrazzaq.com/img/larsa-ziggurat-720.webp",
+    credit: "David Stanley",
+    creditUrl: "https://amerabdulrazzaq.com/en/sites/larsa/"
+},
+       {
+    name: "Tell as-Senkereh",
+    description: "Tell as-Senkereh is the modern archaeological name for the ancient city of Larsa in Dhi Qar Governorate, Iraq. Covering approximately 200 hectares, the site contains extensive remains of temples, palaces, residential buildings, and the ancient religious center. Archaeological investigations revealed the famous E-babbar temple dedicated to the sun god Shamash, as well as a ziggurat and the palace of King Nur-Adad. The site provides important evidence of urban life and political power in ancient southern Mesopotamia.",
+    image: "https://amerabdulrazzaq.com/img/larsa-ziggurat-720.webp",
+    credit: "David Stanley",
+    creditUrl: "https://amerabdulrazzaq.com/en/sites/larsa/"
+},
+        {
+    name: "Tell al-Ubaid Archaeological Site",
+    description: "Tell al-Ubaid is an important prehistoric and archaeological site located near the ancient city of Ur in Dhi Qar Governorate, Iraq. The site gave its name to the Ubaid period, an important cultural phase in southern Mesopotamia dating approximately from 6500 to 3800 BCE. Excavations revealed settlement remains and an Early Dynastic temple dedicated to the goddess Ninhursag. Discoveries from the site include decorated architectural elements, a famous frieze depicting dairy production, and copper animal figures that provide insight into early Sumerian art and religious practices.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tel%20Ubaid.jpg",
+credit: "David Stanley",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Tel_Ubaid.jpg"
+},
+       {
+    name: "Tell al-Lahm Archaeological Site",
+    description: "Tell al-Lahm is an archaeological site located southeast of the ancient city of Ur in Dhi Qar Governorate, Iraq. The site consists of a large main mound surrounded by smaller archaeological ridges and depressions near an ancient canal route. Surface discoveries include pottery fragments, mudbricks, and architectural remains dating to several periods of Mesopotamian history. Its ancient identity has not been conclusively established, although the names Kisiga and Kuara have been proposed by researchers.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+      {
+    name: "Chibayish Marshes",
+    description: "The Chibayish Marshes are a major wetland landscape located east of Nasiriyah in Dhi Qar Governorate, southern Iraq. They feature extensive waterways, reed beds, floating vegetation, and diverse wildlife, including water buffalo, fish, and numerous bird species. The marshes support traditional communities whose livelihoods are closely connected to fishing, buffalo raising, reed harvesting, and boat transportation. They form part of the Ahwar of Southern Iraq, a UNESCO World Heritage property recognized for its natural and cultural significance.",
+   image: "https://commons.wikimedia.org/wiki/Special:FilePath/Chibayish%20Marshes%20in%20Iraq%2001.jpg",
+credit: "Alli Khalil",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Chibayish_Marshes_in_Iraq_01.jpg"
+},
+        {
+    name: "Central Marshes",
+    description: "The Central Marshes are one of the major wetland systems of southern Iraq, extending across parts of Dhi Qar, Maysan, and Basra Governorates. They consist of interconnected waterways, reed beds, shallow lakes, natural islands, and traditional marsh settlements. The wetlands provide important habitats for fish, migratory birds, and other wildlife while supporting local communities through fishing, buffalo raising, and reed-based crafts. The Central Marshes form part of the UNESCO-listed Ahwar of Southern Iraq World Heritage property.",
+   image: "https://commons.wikimedia.org/wiki/Special:FilePath/Marshes%20in%20southern%20Iraq.jpeg",
+credit: "Almendilawi",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Marshes_in_southern_Iraq.jpeg"
+},
+        {
+    name: "Hammar Marshes",
+    description: "The Hammar Marshes are an extensive wetland system located south of the Euphrates River across parts of Dhi Qar and Basra Governorates in southern Iraq. The area contains large bodies of shallow water, natural channels, reed beds, and seasonal wetlands. It provides habitats for numerous aquatic birds, fish, and water buffalo while supporting traditional marsh communities. The Hammar Marshes are an important ecological and cultural component of the Ahwar of Southern Iraq UNESCO World Heritage property.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Marshes%20of%20IRAQ%201.jpg",
+credit: "I.hadi.iq",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Marshes_of_IRAQ_1.jpg"
+},
+        {
+    name: "Chibayish Floating Villages",
+    description: "The Chibayish Floating Villages are traditional settlements located among the waterways and reed beds of the Mesopotamian Marshes in Dhi Qar Governorate, Iraq. Some settlements are built on artificial islands formed from layers of reeds and natural vegetation, creating a distinctive living environment closely connected to the surrounding water. Residents traditionally use small wooden boats for transportation and depend on fishing, buffalo raising, and reed harvesting. These villages represent an important part of the cultural heritage and traditional lifestyle of the Marsh Arabs.",
+   image: "https://commons.wikimedia.org/wiki/Special:FilePath/Chibayish%20Marshes%20in%20Iraq%2001.jpg",
+credit: "Alli Khalil",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Chibayish_Marshes_in_Iraq_01.jpg"
+},
+        {
+    name: "Traditional Marsh Mudhif Houses",
+    description: "Traditional Marsh Mudhif Houses are distinctive architectural structures found in the Mesopotamian Marshes of southern Iraq, particularly around Chibayish in Dhi Qar Governorate. They are constructed primarily from locally harvested reeds and feature impressive arched roofs supported by curved reed columns. Mudhifs traditionally serve as communal guesthouses where visitors are welcomed, community meetings are held, and social matters are discussed. Their sustainable construction techniques and cultural role represent an important element of the intangible heritage of the Marsh Arab communities.",
+    image: "https://img.atlasobscura.com/382HAC8Lix-IhvgbAZR8rueJvG1SjIJGMNOFqPeiKcM/rt%3Afit/w%3A1200/q%3A80/sm%3A1/scp%3A1/ar%3A1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wMTdiNGZmNC05ZDI3LTRkOTAtYWM5Ni04Mzc4NmQzZDJjNzlkZThkZTZmZGMyMzkwZTJjZjlfMzA5NDM3OTM3NjJfMzIzMDAwZDA2Nl9iLmpwZw.jpg",
+credit: "Atlas Obscura",
+creditUrl: "https://www.atlasobscura.com/places/mudhif-houses"
+},
+       {
+    name: "Nasiriyah Corniche",
+    description: "Nasiriyah Corniche is a popular riverside promenade located along the Euphrates River in the city of Nasiriyah, Dhi Qar Governorate, Iraq. It provides residents and visitors with open public spaces for walking, relaxing, and enjoying views of the river. The corniche is an important recreational and social destination within the city, connecting the urban landscape with the natural environment of the Euphrates.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Naserya%20kornish.jpg",
+credit: "Mohamad Bagher Nasery",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Naserya_kornish.jpg"
+},
+        {
+    name: "Euphrates River in Nasiriyah",
+    description: "The Euphrates River is a major geographical and historical feature of Nasiriyah in Dhi Qar Governorate, Iraq. Its waters have supported agriculture, settlement, and economic activities throughout the region's history. The river forms an important part of the city's landscape, with residential areas, agricultural lands, bridges, and public spaces located along its banks. It remains closely connected to the cultural identity and daily life of the people of Nasiriyah.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Nasiriyah%20%281%29.jpg",
+credit: "David Stanley",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Nasiriyah_(1).jpg"
+},
+        {
+    name: "Nasiriyah Old City",
+    description: "Nasiriyah Old City represents the historic urban core of Nasiriyah in Dhi Qar Governorate, Iraq. Its traditional streets, historic commercial areas, and older residential neighborhoods reflect the city's development as an important regional center in southern Iraq. The area preserves elements of traditional architecture, local markets, and community life that illustrate the social and economic history of the city.",
+    image: "https://iraqmemory.net/en/%D8%AA%D8%AD%D9%85%D9%8A%D9%84/IM-1923-0002",
+credit: "The Pictured Memory of Iraq",
+creditUrl: "https://iraqmemory.net/en/%D8%B5%D9%88%D8%B1%D8%A9/IM-1923-0002"
+},
+        {
+    name: "Nasiriyah Heritage Museum",
+    description: "The Nasiriyah Heritage Museum, also known as the Dhi Qar Civilization Museum, is located in Nasiriyah, Iraq. It preserves and displays archaeological discoveries from the ancient cities of southern Mesopotamia, including Ur, Eridu, Larsa, and Lagash. Its collections cover a wide historical period, from prehistoric times through the Islamic era, presenting artifacts that illustrate the development of Sumerian civilization and the cultural history of Dhi Qar Governorate. The museum is an important destination for visitors interested in the archaeology and heritage of southern Iraq.",
+   image: "https://commons.wikimedia.org/wiki/Special:FilePath/Nasiriyah%20%282%29.jpg",
+credit: "David Stanley",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Nasiriyah_(2).jpg"
+},
     ]
 },
 
    "Maysan": {
     description: "Maysan is a historic governorate in southeastern Iraq, famous for its marshlands, traditional Marsh Arab culture, historic Shanasheel houses, rivers and ancient archaeological sites.",
     landmarks: [
-        "Hawizeh Marshes",
-        "Central Marshes",
-        "Amarah Corniche",
-        "Amarah Saray Bridge",
-        "Amarah Old City",
-        "Amarah Traditional Shanasheel Houses",
-        "Amarah Old Bazaar",
-        "Tigris River",
-        "Al-Kahla River",
-        "Al-Musharah River",
-        "Al-Majar Al-Kabir Historic Town",
-        "Al-Majar River",
-        "Naysan Archaeological Site",
-        "Ancient Charax Spasinu",
-        "Tomb of Ezra (Al-Uzair)",
-        "Ali Al-Sharqi Town",
-        "Ali Al-Gharbi Town",
-        "Maysan Marsh Arab Villages",
-        "Traditional Marsh Mudhif Houses",
-        "Maysan Palm Groves"
+        {
+    name: "Hawizeh Marshes",
+    description: "The Hawizeh Marshes are one of Iraq's most important wetland ecosystems, located mainly in Maysan Governorate near the Iranian border. They are famous for their extensive reed beds, waterways, water buffalo, fishing activities, and rich biodiversity. The marshes are part of the Ahwar of Southern Iraq UNESCO World Heritage Site.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hawizeh%20Marsh%201.jpg",
+    credit: "Ahmedallebban",
+    creditUrl: "https://rafidainiraq.com/en/hawizeh/"
+},
+        {
+    name: "Central Marshes",
+    description: "The Central Marshes are an extensive wetland ecosystem in southern Iraq, shared by Maysan, Dhi Qar, and Basra Governorates. They are characterized by wide water channels, reed beds, lakes, and rich wildlife. The marshes support traditional fishing, water buffalo breeding, and the unique lifestyle of the Marsh Arab communities. They are part of the Ahwar of Southern Iraq UNESCO World Heritage Site.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Iraq%20marshes%201994.jpg",
+    credit: "",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Iraq_marshes_1994.jpg"
+},
+       {
+    name: "Amarah Corniche",
+    description: "Amarah Corniche is a recreational riverside destination in Maysan's capital city. The corniche along Al-Mashrah River features walking paths, green spaces, fountains, and seating areas. It provides residents and visitors with a pleasant place to relax and enjoy views of the river.",
+    image: "https://cdn.964media.com/65741d10-d616-422a-1ad5-9370e7cb3a00/large",
+    credit: "964media",
+    creditUrl: "https://en.964media.com/26021/"
+},
+        {
+    name: "Amarah Saray Bridge",
+    description: "Amarah Saray Bridge is a recognizable bridge in the city of Amarah, Maysan Governorate. Its illuminated arches create a distinctive nighttime view and make it a notable part of the city's urban landscape. The bridge serves as an important connection between areas of the city.",
+    image: "https://www.alsumaria.tv/uploadImages/DocumentImages/NB-192950-636207743882937782.jpg",
+credit: "Alsumaria News",
+creditUrl: "https://www.alsumaria.tv/news/192950/alsumaria-news/ar"
+},
+        {
+    name: "Amarah Old City",
+    description: "Amarah Old City represents the historic urban heart of Maysan's capital. Its traditional streets, old markets, riverside locations, and historic buildings reflect the city's development during the Ottoman period and the early twentieth century. The area preserves important aspects of the architectural and cultural heritage of southern Iraq.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/2795819%20orig.jpg",
+    credit: "Jabbar Mohsen",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:2795819_orig.jpg"
+},
+       {
+    name: "Amarah Traditional Shanasheel Houses",
+    description: "The traditional Shanasheel houses of Amarah are an important part of the architectural heritage of Maysan. These historic houses are distinguished by their wooden balconies, decorative latticework, and traditional designs. They reflect the cultural and architectural identity of old Amarah, although many of these buildings require restoration and preservation.",
+   image: "https://commons.wikimedia.org/wiki/Special:FilePath/Amarah%20Shanasheel.jpg",
+credit: "Montzr 1",
+creditUrl: "https://rafidainiraq.com/en/amarahsh/"
+},
+        {
+    name: "Amarah Old Bazaar",
+    description: "Amarah Old Bazaar is a traditional commercial area in the heart of the city. Its shops and narrow streets reflect the local trading culture and everyday life of Maysan. The bazaar has historically served as an important center for selling food, clothing, household goods, and traditional products.",
+    image: "https://iraqmemory.net/en/تحميل/IM-1916-0172",
+credit: "The Pictured Memory of Iraq Collection",
+creditUrl: "https://iraqmemory.net/en/صورة/IM-1916-0172"
+},
+        {
+    name: "Tigris River",
+    description: "The Tigris River is one of the most important waterways in Iraq and flows through the city of Amarah in Maysan Governorate. It supports agriculture, fishing, transportation, and daily life in the surrounding communities. The riverbanks also provide scenic views and connect the city with the wider landscapes of southern Iraq.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Airmen%2C%20Soldiers%20patrol%20the%20tigris.jpg",
+    credit: "U.S. Department of Defense",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Airmen,_Soldiers_patrol_the_tigris.jpg"
+},
+        {
+    name: "Al-Kahla River",
+    description: "Al-Kahla River is a waterway in Maysan Governorate that branches from the Tigris River and flows toward the Hawizeh Marshes. It extends through the Al-Kahla district and divides into several smaller streams. The river supports nearby agricultural lands and local communities and forms an important part of the region's wetland environment.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+       {
+    name: "Al-Musharah River",
+    description: "Al-Musharah River is a waterway in Maysan Governorate, flowing through the Al-Mashrah area near Amarah. It is connected to the region's traditional waterways and marshland environment. The river has historically supported transportation, fishing, agriculture, and settlements along its banks.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Al-Majar Al-Kabir Historic Town",
+    description: "Al-Majar Al-Kabir is a historic town in Maysan Governorate, located along the Majar River. It is known for its traditional houses, wooden Shanasheel balconies, and cultural heritage. The river has historically connected the town with nearby marshes, while boats continue to reflect the area's close relationship with waterways.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Majar%20al-Kabir%201.jpg",
+    credit: "Mustafa-Safaa-muhsen-almaliki",
+    creditUrl: "https://www.rafidainiraq.com/en/majar/"
+},
+        {
+    name: "Al-Majar River",
+    description: "Al-Majar River flows through the Al-Majar Al-Kabir area in Maysan Governorate. It is an important part of the local landscape and has historically supported transportation, fishing, and agriculture. The river is closely connected to the traditional life of nearby communities and provides access to the marshes of southern Iraq.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+        {
+    name: "Naysan Archaeological Site",
+    description: "Naysan is an important archaeological site in Maysan Governorate, associated with the ancient city of Charax Spasinu, the capital of the ancient kingdom of Characene. Archaeological and geophysical investigations have revealed evidence of an organized ancient settlement, including streets, domestic buildings, and monumental structures. The site provides valuable evidence of the political and commercial history of southern Mesopotamia.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Initial%20Geophys%20for%20the%20Archaeological%20site%20of%20Naysan%2C%20Iraq.png",
+credit: "D A R C 12345",
+creditUrl: "https://commons.wikimedia.org/wiki/File:Initial_Geophys_for_the_Archaeological_site_of_Naysan,_Iraq.png"
+},
+        {
+    name: "Ancient Charax Spasinu",
+    description: "Charax Spasinu was an important ancient port city and the capital of the kingdom of Characene in southern Mesopotamia. It was founded during the Hellenistic period and became a major center of trade connecting Mesopotamia with the Persian Gulf and distant regions. Its archaeological remains include ancient city walls, streets, and buildings. The site is also identified with Naysan in southern Iraq.",
+    image: "https://www.sueddeutsche.de/2026/03/19/1dc285e5-9b5e-47fb-b114-b56a504fa500.jpg?fm=jpeg&q=60&rect=156%2C0%2C848%2C477&width=1000",
+credit: "Süddeutsche Zeitung",
+creditUrl: "https://www.sueddeutsche.de/wissen/irak-archaeologie-stadt-alexander-grosse-charax-spasinou-konstanz-iran-li.3386913"
+},
+        {
+    name: "Tomb of Ezra (Al-Uzair)",
+    description: "The Tomb of Ezra, known locally as Al-Uzair, is a historic religious shrine located beside the Tigris River in Maysan Governorate. It is traditionally associated with Ezra the Scribe and has been an important pilgrimage destination for Jewish and Muslim communities. The shrine is distinguished by its turquoise dome and historical religious significance.",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ezer%20Mosque.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://commons.wikimedia.org/wiki/File:Ezer_Mosque.jpg"
+},
+        {
+    name: "Ali Al-Sharqi Town",
+    description: "Ali Al-Sharqi is a town in Maysan Governorate, southeastern Iraq. It is part of the region's traditional rural landscape, characterized by agricultural lands, palm trees, and waterways. The town reflects the local culture and lifestyle of communities in southern Iraq.",
+    image: "https://www.ina.iq/uploads/posts/2021-04/upload_1617969675_341392980.jpg",
+credit: "Iraqi News Agency (INA)",
+creditUrl: "https://ina.iq/ar/reports/123349--.html"
+},
+       {
+    name: "Ali Al-Gharbi Town",
+    description: "Ali Al-Gharbi is a town in northern Maysan Governorate, located near the Tigris River. The area is known for its agricultural surroundings, palm groves, and traditional rural communities. Its location along the river has influenced local livelihoods, farming, and transportation throughout the region.",
+    image: "",
+    credit: "",
+    creditUrl: ""
+},
+       {
+    name: "Maysan Marsh Arab Villages",
+    description: "The Marsh Arab villages of Maysan are traditional settlements located among the waterways and wetlands of southern Iraq. Many communities have historically depended on fishing, water buffalo breeding, reed harvesting, and boat transportation. Their distinctive lifestyle and cultural traditions represent an important part of Iraq's intangible heritage.",
+   image: "https://images.squarespace-cdn.com/content/v1/676d92729beda8223cf4a750/0aa9c88f-a92e-4170-814b-bd134c2f3a1a/W10112-Large-al-Bedda-village1-1024x683.jpg",
+credit: "Tor Eigeland",
+creditUrl: "https://www.toreigeland.com/marsh-arabs-of-iraq"
+},
+       {
+    name: "Traditional Marsh Mudhif Houses",
+    description: "Traditional Mudhif houses are distinctive reed-built structures found in the marshlands of Maysan and southern Iraq. They are traditionally constructed from bundles of reeds and serve as communal guesthouses for receiving visitors, holding meetings, and hosting social occasions. Their curved arches and natural materials represent the architectural heritage of the Marsh Arab communities.",
+    image: "https://img.atlasobscura.com/382HAC8Lix-IhvgbAZR8rueJvG1SjIJGMNOFqPeiKcM/rt%3Afit/w%3A1200/q%3A80/sm%3A1/scp%3A1/ar%3A1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wMTdiNGZmNC05ZDI3LTRkOTAtYWM5Ni04Mzc4NmQzZDJjNzlkZThkZTZmZGMyMzkwZTJjZjlfMzA5NDM3OTM3NjJfMzIzMDAwZDA2Nl9iLmpwZw.jpg",
+    credit: "David Stanley",
+    creditUrl: "https://www.atlasobscura.com/places/mudhif-houses"
+},
+        {
+    name: "Maysan Palm Groves",
+    description: "Maysan Palm Groves are traditional agricultural landscapes spread across the governorate, especially near rivers and settlements. Date palms are an important part of the local environment, economy, and cultural identity. The groves provide dates, shade, and habitats for wildlife while reflecting the traditional agricultural heritage of southern Iraq.",
+    image: "https://cdn.964media.com/7b77c00c-27f8-44b0-e9d5-38afb2694200/large",
+credit: "964media",
+creditUrl: "https://en.964media.com/37482/"
+},
     ]
 },
 
